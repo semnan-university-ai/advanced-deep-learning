@@ -1,0 +1,19 @@
+entrypoint: lecture02_ddpm
+experiment: cifar-latent-cfg
+mode: full
+seed: 42
+batch_size: 1
+accumulation: 16
+train_examples: 20000
+sample_count: 128
+subset_selection: PyTorch CPU randperm with seed 42 for train and 43 for test; take the first configured count.
+learning_rate: 0.0005
+timesteps: 200
+beta_schedule: squaredcos_cap_v2
+dataset_license: "CIFAR-10 source and terms: https://cave.cs.toronto.edu/kriz/cifar.html"
+smoke_run: experiments/lecture_02/cifar-latent-cfg-smoke
+space: latent
+conditioned: true
+latent_scale: 1.0
+vae_checkpoint: experiments/lecture_02/cifar-vae-full/latest.pt
+classifier_checkpoint: experiments/lecture_01/cifar10-full-42/latest.pt

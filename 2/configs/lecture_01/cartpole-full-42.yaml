@@ -1,0 +1,13 @@
+entrypoint: lecture01_dqn
+experiment: cartpole-dqn
+mode: full
+seed: 42
+episodes: 200
+test_episodes: 20
+learning_rate: 0.001
+discount: 0.99
+batch_size: 64
+replay_capacity: 10000
+epsilon_decay_steps: 2000
+target_sync_steps: 250
+smoke_run: experiments/lecture_01/cartpole-smoke-42

@@ -1,0 +1,8 @@
+entrypoint: lecture01_embeddings
+experiment: mnist-embeddings
+mode: full
+seed: 2026
+epochs: 5
+batch_size: 128
+dataset_license: "MNIST data distribution: https://github.com/cvdfoundation/mnist"
+smoke_run: experiments/lecture_01/embeddings-smoke-2026

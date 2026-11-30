@@ -1,0 +1,12 @@
+entrypoint: lecture01_classify
+experiment: mnist-small-cnn
+dataset: MNIST
+dataset_version: "Original MNIST train/test split"
+dataset_license: "MNIST data distribution terms: https://yann.lecun.com/exdb/mnist/"
+model: compact-cnn-v1
+model_license: Project-authored model architecture
+seed: 123
+mode: smoke
+epochs: 1
+batch_size: 128
+learning_rate: 0.001

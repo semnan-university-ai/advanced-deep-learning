@@ -1,0 +1,8 @@
+entrypoint: lecture06_shap
+experiment: wdbc-shap
+mode: smoke
+seed: 2026
+dataset: wdbc
+models: [logistic, forest, boosting, mlp]
+examples: 4
+nsamples: 128

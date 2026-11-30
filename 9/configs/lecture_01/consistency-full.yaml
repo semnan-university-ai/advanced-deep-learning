@@ -1,0 +1,12 @@
+entrypoint: lecture01_flow
+experiment: mnist-consistency
+method: consistency
+mode: full
+seed: 42
+batch_size: 1
+gradient_accumulation: 8
+examples: 12000
+subset_selection: The first examples indices from torch.randperm on CPU with seed 42
+learning_rate: 0.001
+dataset_license: "MNIST data distribution: https://github.com/cvdfoundation/mnist"
+smoke_run: experiments/lecture_01/consistency-smoke

@@ -1,0 +1,6 @@
+entrypoint: lecture04_tabular
+experiment: adult-xai
+mode: smoke
+seed: 2026
+models: [logistic, tree, forest, mlp]
+examples: 4

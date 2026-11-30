@@ -1,0 +1,9 @@
+entrypoint: lecture07_masked
+experiment: masked-language
+task: language
+mode: smoke
+seed: 42
+model: google-bert/bert-base-uncased
+model_revision: 86b5e0934494bd15c9632b12f734a8a67f723594
+batch_size: 1
+test_examples: 4

@@ -1,0 +1,9 @@
+entrypoint: lecture05_image_lime
+experiment: cifar-lime
+mode: full
+seed: 123
+image_count: 24
+perturbations: 1000
+feature_count: 10
+subset_selection: First configured number of indices from NumPy default_rng seeded permutation of the official CIFAR-10 test split.
+smoke_run: experiments/lecture_05/cifar-lime-smoke-123

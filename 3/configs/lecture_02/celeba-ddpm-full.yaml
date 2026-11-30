@@ -1,0 +1,16 @@
+entrypoint: lecture02_celeba
+experiment: celeba-ddpm
+mode: full
+seed: 42
+batch_size: 1
+accumulation: 16
+train_examples: 12000
+sample_count: 128
+subset_selection: PyTorch CPU randperm with seed 42 for train and 43 for test; take the first configured count.
+learning_rate: 0.0005
+timesteps: 200
+beta_schedule: squaredcos_cap_v2
+dataset_license: "Noncommercial research only. https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html#agreement"
+smoke_run: experiments/lecture_02/celeba-ddpm-smoke
+dataset: CelebA
+resolution: 64

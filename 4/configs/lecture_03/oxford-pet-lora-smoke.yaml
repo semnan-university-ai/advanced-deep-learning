@@ -1,0 +1,27 @@
+entrypoint: lecture03_lora
+experiment: oxford-pet-sd15-lora
+mode: smoke
+seed: 42
+dataset: Oxford-IIIT Pet
+dataset_version: Official trainval and test splits
+dataset_license: "CC BY-SA 4.0. https://www.robots.ox.ac.uk/~vgg/data/pets/#license"
+model: stable-diffusion-v1-5/stable-diffusion-v1-5
+model_revision: 451f4fe16113bff5a5d2269ed5ad43b0592e9a14
+model_license: CreativeML OpenRAIL-M
+clip: openai/clip-vit-base-patch32
+clip_revision: 3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
+batch_size: 1
+accumulation: 4
+rank: 4
+resolution: 512
+gradient_checkpointing: true
+attention: sliced
+vae_slicing: true
+vae_tiling: true
+train_examples: 4
+test_examples: 2
+train_steps: 1
+subset_selection: SHA-256 sort by seed plus original identifier within each official split
+learning_rate: 0.0001
+guidance_scales: [3.0]
+inference_steps: [4]

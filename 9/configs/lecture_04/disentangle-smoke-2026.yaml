@@ -1,0 +1,14 @@
+entrypoint: lecture04_disentangle
+experiment: disentangle
+mode: smoke
+seed: 2026
+batch_size: 32
+train_count: 96
+test_count: 96
+epochs: 2
+latent_size: 6
+learning_rate: 0.003
+treatments:
+  standard-vae: 0.001
+  beta-vae: 0.004
+subset_selection: Permute the Cartesian product of square center position and brightness with NumPy default_rng. Use the first training and last test indices.

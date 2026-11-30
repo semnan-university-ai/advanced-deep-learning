@@ -1,0 +1,14 @@
+entrypoint: lecture02_score
+experiment: cifar-consistency
+method: consistency
+mode: full
+seed: 42
+batch_size: 1
+gradient_accumulation: 8
+examples: 12000
+subset_selection: The first examples indices from torch.randperm on CPU with seed 42
+learning_rate: 0.001
+dataset_license: "CIFAR-10 source: https://cave.cs.toronto.edu/kriz/cifar.html"
+smoke_run: experiments/lecture_02/cifar-consistency-smoke
+sample_count: 128
+sampling_steps: 100

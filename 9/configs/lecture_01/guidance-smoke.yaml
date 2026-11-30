@@ -1,0 +1,11 @@
+entrypoint: lecture01_guidance
+experiment: mnist-classifier-guidance
+mode: smoke
+seed: 42
+sampling_steps: 10
+bound_images: 1
+samples: 2
+guidance_scale: 1.0
+denoiser_checkpoint: experiments/lecture_01/ddpm-squaredcos_cap_v2-full/latest.pt
+classifier_checkpoint: experiments/lecture_01/mnist-full-42/latest.pt
+dataset_license: "MNIST source: https://github.com/cvdfoundation/mnist"

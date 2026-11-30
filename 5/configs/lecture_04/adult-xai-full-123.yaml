@@ -1,0 +1,7 @@
+entrypoint: lecture04_tabular
+experiment: adult-xai
+mode: full
+seed: 123
+models: [logistic, tree, forest, mlp]
+examples: 24
+smoke_run: experiments/lecture_04/adult-xai-smoke-123

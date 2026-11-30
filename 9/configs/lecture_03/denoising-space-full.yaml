@@ -1,0 +1,10 @@
+entrypoint: lecture03_space
+experiment: denoising-space
+mode: full
+seed: 42
+batch_size: 1
+count: 512
+model: stable-diffusion-v1-5/stable-diffusion-v1-5
+revision: 451f4fe16113bff5a5d2269ed5ad43b0592e9a14
+subset_selection: First configured indices of a PyTorch CPU permutation with seed 42.
+smoke_run: experiments/lecture_03/denoising-space-smoke

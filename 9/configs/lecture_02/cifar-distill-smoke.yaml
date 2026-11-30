@@ -1,0 +1,12 @@
+entrypoint: lecture02_distill
+experiment: cifar-distill
+mode: smoke
+seed: 42
+batch_size: 1
+accumulation: 16
+examples: 32
+samples: 4
+learning_rate: 0.0002
+teacher_checkpoint: experiments/lecture_02/cifar-ddpm-squaredcos_cap_v2-smoke/latest.pt
+subset_selection: Take the first examples entries from PyTorch CPU randperm with seed 42.
+dataset_license: "CIFAR-10 source: https://cave.cs.toronto.edu/kriz/cifar.html"

@@ -1,0 +1,9 @@
+entrypoint: lecture05_lime
+experiment: adult-lime
+mode: full
+seed: 123
+models: [forest, mlp]
+perturbations: [500, 1000, 5000, 10000]
+kernel_widths: [2.0, 4.0, 8.0]
+feature_counts: [3, 5, 10]
+smoke_run: experiments/lecture_05/adult-lime-smoke-123

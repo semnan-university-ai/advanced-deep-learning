@@ -1,0 +1,15 @@
+entrypoint: lecture07_blip
+experiment: blip-captioning
+task: captioning
+mode: smoke
+seed: 42
+model: Salesforce/blip-image-captioning-base
+model_revision: 82a37760796d32b1411fe092ab5d4e227313294b
+batch_size: 1
+accumulation: 4
+train_examples: 8
+test_examples: 4
+train_steps: 1
+learning_rate: 0.0002
+test_nf4: true
+subset_selection: Official train and validation split sorted by SHA-256 of seed and original ID.

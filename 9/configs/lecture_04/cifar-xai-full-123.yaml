@@ -1,0 +1,7 @@
+entrypoint: lecture04_image
+experiment: cifar-xai
+mode: full
+seed: 123
+examples: 100
+subset_selection: First configured count of a seeded permutation of the original test indices.
+smoke_run: experiments/lecture_04/cifar-xai-smoke-123

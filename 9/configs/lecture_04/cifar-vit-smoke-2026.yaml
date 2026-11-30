@@ -1,0 +1,10 @@
+entrypoint: lecture04_vit
+experiment: cifar-vit
+mode: smoke
+seed: 2026
+train_count: 256
+test_count: 64
+factor_examples: 16
+epochs: 1
+batch_size: 128
+subset_selection: Use NumPy default_rng permutations with seed for train and seed plus one for test.

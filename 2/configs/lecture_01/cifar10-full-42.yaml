@@ -1,0 +1,13 @@
+entrypoint: lecture01_classify
+experiment: cifar10-small-cnn
+dataset: CIFAR-10
+dataset_version: "Original CIFAR-10 Python batch release"
+dataset_license: "Dataset terms and upstream image provenance: https://www.cs.toronto.edu/~kriz/cifar.html"
+model: compact-cnn-v1
+model_license: Project-authored model architecture
+seed: 42
+mode: full
+epochs: 15
+batch_size: 128
+learning_rate: 0.001
+smoke_run: experiments/lecture_01/cifar10-smoke-42

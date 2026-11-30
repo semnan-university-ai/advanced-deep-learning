@@ -1,0 +1,8 @@
+entrypoint: lecture07_regions
+experiment: coco-regions
+mode: smoke
+seed: 42
+test_examples: 4
+batch_size: 1
+confidence_threshold: 0.5
+subset_selection: Use the first configured count of captioned validation IDs sorted by SHA-256 of seed and ID.

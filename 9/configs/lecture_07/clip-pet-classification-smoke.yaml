@@ -1,0 +1,12 @@
+entrypoint: lecture07_clip
+experiment: clip-pet-classification
+mode: smoke
+seed: 42
+task: pet-classification
+model: openai/clip-vit-base-patch32
+model_revision: 3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268
+batch_size: 1
+train_examples: 12
+test_examples: 12
+train_steps: 4
+subset_selection: Seed-42 permutation of the official Oxford-IIIT Pet test split.

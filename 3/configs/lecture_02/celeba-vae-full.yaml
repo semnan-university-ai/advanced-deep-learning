@@ -1,0 +1,17 @@
+entrypoint: lecture02_autoencoder
+experiment: celeba-vae
+mode: full
+seed: 42
+batch_size: 1
+accumulation: 16
+resolution: 64
+dataset: CelebA
+dataset_version: Original aligned and cropped split
+dataset_license: "https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html#agreement"
+train_examples: 15000
+test_examples: 256
+subset_selection: Take the first configured number of indices of a PyTorch CPU randperm with seed 42 for train and 43 for test.
+epochs: 2
+learning_rate: 0.0005
+kl_weight: 0.001
+smoke_run: experiments/lecture_02/celeba-vae-smoke

@@ -1,0 +1,8 @@
+entrypoint: lecture06_shap
+experiment: adult-shap
+mode: smoke
+seed: 123
+dataset: adult
+models: [logistic, forest, boosting, mlp]
+examples: 4
+nsamples: 128

@@ -1,0 +1,13 @@
+entrypoint: lecture02_ddpm
+experiment: cifar-ddpm-squaredcos_cap_v2
+mode: smoke
+seed: 42
+batch_size: 1
+accumulation: 16
+train_examples: 32
+sample_count: 4
+subset_selection: PyTorch CPU randperm with seed 42 for train and 43 for test; take the first configured count.
+learning_rate: 0.0005
+timesteps: 200
+beta_schedule: squaredcos_cap_v2
+dataset_license: "CIFAR-10 source and terms: https://cave.cs.toronto.edu/kriz/cifar.html"

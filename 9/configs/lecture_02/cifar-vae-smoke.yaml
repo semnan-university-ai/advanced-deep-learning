@@ -1,0 +1,16 @@
+entrypoint: lecture02_autoencoder
+experiment: cifar-vae
+mode: smoke
+seed: 42
+batch_size: 1
+accumulation: 16
+resolution: 32
+dataset: CIFAR-10
+dataset_version: Original Python batch release
+dataset_license: "https://cave.cs.toronto.edu/kriz/cifar.html"
+train_examples: 32
+test_examples: 4
+subset_selection: Take the first configured number of indices of a PyTorch CPU randperm with seed 42 for train and 43 for test.
+epochs: 1
+learning_rate: 0.0005
+kl_weight: 0.001

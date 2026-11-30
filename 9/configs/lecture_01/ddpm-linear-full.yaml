@@ -1,0 +1,12 @@
+entrypoint: lecture01_diffusion
+experiment: ddpm-mnist-linear
+mode: full
+seed: 42
+epochs: 1
+batch_size: 1
+gradient_accumulation: 16
+learning_rate: 0.0005
+timesteps: 100
+beta_schedule: linear
+dataset_license: "MNIST data distribution: https://github.com/cvdfoundation/mnist"
+smoke_run: experiments/lecture_01/ddpm-linear-smoke

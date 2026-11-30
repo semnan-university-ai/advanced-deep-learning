@@ -1,0 +1,13 @@
+entrypoint: lecture01_transfer
+experiment: transfer-fine_tuning
+dataset: CIFAR-10
+dataset_version: Original CIFAR-10 Python batch release
+dataset_license: "CIFAR-10 data release and upstream image provenance: https://cave.cs.toronto.edu/kriz/cifar.html"
+model: ResNet18
+model_license: "Torchvision implementation BSD-3-Clause. ImageNet weights and upstream data terms apply to pretrained variants."
+seed: 42
+mode: full
+epochs: 6
+batch_size: 64
+strategy: fine_tuning
+smoke_run: experiments/lecture_01/transfer-fine_tuning-smoke
